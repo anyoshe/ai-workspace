@@ -1,18 +1,28 @@
 # Python
 __pycache__/
 *.pyc
-
-# Virtual env
-ai_env/
-venv/
-.env
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Node/JS (if you mix projects)
-node_modules/
-build/
-dist/
 *.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+ai_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+build/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
 .DS_Store
+Thumbs.db
