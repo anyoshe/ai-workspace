@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+ai_env/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node/JS (if you mix projects)
+node_modules/
+build/
+dist/
+*.pyo
+.DS_Store
